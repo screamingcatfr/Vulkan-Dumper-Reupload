@@ -1,4 +1,6 @@
-# Vulkan Dumper
+# Vulkan-Dumper-Reupload
+
+Since the original Vulkan-Dumper by Collafranca has since been taking down, I managed to download the source and saved it for some debugging and understanding of the code. Please understand I do NOT claim the work that was done on this, this is simply a reupload.
 
 Vulkan restores PE images by dumping them from memory. It was specifically designed for processes protected by dynamic code encryption, implemented by the [hyperion](https://roblox.fandom.com/wiki/Hyperion) and [theia](https://reversingthread.info/index.php/2024/01/10/the-finals-defeating-theia-packer/) anti-tamper solutions. Vulkan can also dump regular images from memory as well as modules loaded by a process.
 
@@ -6,7 +8,7 @@ Vulkan has been tested on [Roblox](https://roblox.com) and [The Finals](https://
 
 ## How to use
 
-After downloading the latest version from the [releases](https://github.com/Collafranca/Vulkan-Dumper/releases) tab, you can run it from the command line like so:
+After downloading the latest version from the [releases](https://github.com/screamingcatfr/Vulkan-Dumper-Reupload/releases) tab, you can run it from the command line like so:
 
 ```
 vulkan.exe -p <TARGET_PROCESS> -o <OUTPUT_FILE> --resolve-imports
