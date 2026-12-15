@@ -1,6 +1,6 @@
 # Vulkan-Dumper-Reupload
 
-# Since the original Vulkan-Dumper by Collafranca has since been taking down, I managed to download the source and saved it for some debugging and understanding of the code. Please understand I do NOT claim the work that was done on this, this is simply a reupload.
+# Since the original Vulkan-Dumper by Collafranca has since been taken down, I managed to download the source and saved it for some debugging and understanding of the code. Please understand I do NOT claim the work that was done on this, this is simply a reupload.
 
 Vulkan restores PE images by dumping them from memory. It was specifically designed for processes protected by dynamic code encryption, implemented by the [hyperion](https://roblox.fandom.com/wiki/Hyperion) and [theia](https://reversingthread.info/index.php/2024/01/10/the-finals-defeating-theia-packer/) anti-tamper solutions. Vulkan can also dump regular images from memory as well as modules loaded by a process.
 
